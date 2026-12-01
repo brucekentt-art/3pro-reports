@@ -9,16 +9,16 @@
     },
     "closed_count": 186
   },
-  "yesterday_date": "2026-11-27",
+  "yesterday_date": "2026-11-30",
   "today": {
-    "total": 79,
+    "total": 78,
     "counts": {
-      "New": 45,
+      "New": 44,
       "Resolved": 12,
       "Feedback": 17,
       "In Progress": 5
     },
-    "closed_count": 186
+    "closed_count": 187
   },
-  "today_date": "2026-11-30"
+  "today_date": "2026-12-02"
 }
