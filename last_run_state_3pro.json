@@ -1,16 +1,5 @@
 {
   "yesterday": {
-    "total": 79,
-    "counts": {
-      "New": 45,
-      "Resolved": 12,
-      "Feedback": 17,
-      "In Progress": 5
-    },
-    "closed_count": 186
-  },
-  "yesterday_date": "2026-11-30",
-  "today": {
     "total": 78,
     "counts": {
       "New": 44,
@@ -20,5 +9,16 @@
     },
     "closed_count": 187
   },
-  "today_date": "2026-12-02"
+  "yesterday_date": "2026-12-02",
+  "today": {
+    "total": 82,
+    "counts": {
+      "New": 48,
+      "Resolved": 12,
+      "Feedback": 17,
+      "In Progress": 5
+    },
+    "closed_count": 187
+  },
+  "today_date": "2026-12-03"
 }
