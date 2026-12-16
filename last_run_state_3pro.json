@@ -11,9 +11,9 @@
   },
   "yesterday_date": "2026-12-14",
   "today": {
-    "total": 92,
+    "total": 95,
     "counts": {
-      "New": 56,
+      "New": 59,
       "Resolved": 14,
       "Feedback": 17,
       "In Progress": 5
