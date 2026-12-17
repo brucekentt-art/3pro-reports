@@ -1,15 +1,15 @@
 {
   "yesterday": {
-    "total": 90,
+    "total": 95,
     "counts": {
-      "New": 54,
+      "New": 59,
       "Resolved": 14,
       "Feedback": 17,
       "In Progress": 5
     },
     "closed_count": 187
   },
-  "yesterday_date": "2026-12-14",
+  "yesterday_date": "2026-12-16",
   "today": {
     "total": 95,
     "counts": {
@@ -20,5 +20,5 @@
     },
     "closed_count": 187
   },
-  "today_date": "2026-12-16"
+  "today_date": "2026-12-17"
 }
