@@ -1,12 +1,12 @@
 🐞 Redmine 缺陷追踪日报
-项目: 3pro | 2026-12-23 14:45
+项目: 3pro | 2026-12-24 14:54
 
-📊 缺陷总数: 285 (活跃 98个 + 已关闭 187个)
-   活跃缺陷较昨日变动: 0
+📊 缺陷总数: 286 (活跃 99个 + 已关闭 187个)
+   活跃缺陷较昨日变动: +1
    Closed较昨日变动: 0
-   - In Progress: 5 (较昨日: 0)
-   - New: 61 (较昨日: 0)
    - Feedback: 17 (较昨日: 0)
+   - New: 62 (较昨日: +1)
+   - In Progress: 5 (较昨日: 0)
    - Resolved: 15 (较昨日: 0)
 
 👤【按响应人】
@@ -14,13 +14,13 @@
    huang baosheng: 14个 (主要优先级: Normal)
    Fei Gao: 14个 (主要优先级: High)
    qiaoyun wang: 12个 (主要优先级: High)
-   guowu jiang: 8个 (主要优先级: Normal)
+   guowu jiang: 9个 (主要优先级: Normal)
    mingmin bai: 2个 (主要优先级: High)
 
 🔴【按优先级】
    Urgent: 1个 → guowu jiang(1)
    High: 31个 → dk w(7), Fei Gao(7), qiaoyun wang(7)
-   Normal: 62个 → dk w(38), huang baosheng(9), Fei Gao(6)
+   Normal: 63个 → dk w(38), huang baosheng(9), Fei Gao(6)
    Low: 4个 → dk w(3), Fei Gao(1)
 
 📋 详情请查看附件 HTML 报告。
