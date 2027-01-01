@@ -9,7 +9,7 @@
     },
     "closed_count": 187
   },
-  "yesterday_date": "2026-12-30",
+  "yesterday_date": "2026-12-31",
   "today": {
     "total": 99,
     "counts": {
@@ -20,5 +20,5 @@
     },
     "closed_count": 187
   },
-  "today_date": "2026-12-31"
+  "today_date": "2027-01-01"
 }
